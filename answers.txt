@@ -1,0 +1,18 @@
+Worst-case time and space complexity (brief):
+
+addFirst(T):    Time O(1), Space O(1)
+addLast(T):     Time O(1), Space O(1)
+removeFirst():  Time O(1), Space O(1)
+removeLast():   Time O(1), Space O(1)
+insertAtIndex():Time O(n), Space O(1)
+deleteAtIndex():Time O(n), Space O(1)
+get(int):       Time O(n), Space O(1)
+contains(T):    Time O(n), Space O(1)
+size():         Time O(1), Space O(1)
+reverse():      Time O(n), Space O(1) — in-place pointer swap
+swapNodes():    Time O(n) worst-case, Space O(1)
+
+Comparison to arrays:
+- Arrays: O(1) random access, but O(n) insertion/deletion due to shifting.
+- Linked lists: O(n) random access, but O(1) insertion/deletion once node is found. Linked lists use extra memory for node pointers.
+
